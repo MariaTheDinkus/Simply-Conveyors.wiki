@@ -1,4 +1,3 @@
-# Normal Conveyors
 Normal Conveyors consist of the three main types of conveyors. Normal, Vertical, and Inverse.
 
 **Normal**
