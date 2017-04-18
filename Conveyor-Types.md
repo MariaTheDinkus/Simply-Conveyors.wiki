@@ -1,4 +1,4 @@
-Normal Conveyors consist of the three main types of conveyors. Normal, Vertical, and Inverse.
+Conveyors consist of the three main types of conveyors. Normal, Vertical, and Inverse.
 
 **Normal**
 * Sit flat on the ground.
