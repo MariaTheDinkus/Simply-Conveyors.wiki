@@ -1,4 +1,4 @@
-Using the API is quite simple. It let's you make modules and tracks for use in the modular conveyors. You simply need to make an item which implements IModifier.
+Using the API is quite simple. It let's you make modules and tracks for use in the modular conveyors. You simply need to make an item which implements IModifier. The API will be updated to be the same between the 1.10, 1.11, and 1.12 versions of the mod. This will make it easier to add modifiers in different Minecraft versions.
 
 Once you do this you have a few methods you must use. The `update` method is used for causing stuff to happen whilst an entity is on the conveyor. Here's an example:
 
