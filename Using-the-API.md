@@ -21,9 +21,9 @@ Here's an example:
 
  ![](https://puu.sh/wCOed/f6e642ec3d.png)
 
-If `isConductive` returns true, then when looking for the modifiers texture it will add `_powered` and `_unpowered` at the end, depending on if the conveyor is powered or not.
+If `isConductive` returns true, then when looking for the modifiers texture it will add `_powered` and `_unpowered` at the end, depending on if the conveyor the modifier is in is powered or not.
 
-If you need to have the conveyor passively update, you can also implement `IUpdatePassive`. This works exactly the same as `update`, except it does not give an entity instance and is called on every tick rather than only when an entity is on the conveyor.
+If you need to have the modifier passively update, you can also implement `IUpdatePassive`. This works exactly the same as `update`, except it does not give an entity instance and is called on every tick rather than only when an entity is on the conveyor.
 
 `IWrenchable` can be implemented on blocks in order to have `onWrenched` be called when a Conveyor Wrench right-clicks the block. You can set what happens in onWrenched, but by default if the block is a BlockHorizontal, it will rotate it. Here's an example:
 
