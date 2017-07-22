@@ -7,5 +7,5 @@ Tracks:
 Modules:
 * Dropper Module - This module is capable of inputting items below (or above if upside-down) it.
 * Holding Module - This module holds entities in place while powered with a redstone signal.
-* Spike Modules - This module is capable of providing damage to entities. It comes in three types: iron, gold, and diamond. Gold drops XP and diamond drops XP AND player-only items.
+* Spike Modules - This module is capable of providing damage to entities while powered with a redstone signal. It comes in three types: iron, gold, and diamond. Gold drops XP and diamond drops XP AND player-only items.
 * Transporter Module - This module is capable of pulling items onto the conveyor from behind it and inputting items into the inventory in front of it.
