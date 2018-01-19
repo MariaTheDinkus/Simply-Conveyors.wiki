@@ -5,3 +5,5 @@ Basic conveyors are very straightforward. They move entities from point A to poi
 Advanced conveyors are slightly more complex. They are capable of having items pumped on (not off) of them. This allows you to use hoppers and also pipes from different mods to input items onto the conveyor. These also come in upside-down form.
 
 Modular conveyors are the most complex and useful type of conveyor. They are capable of having different modifiers put inside of them to alter their abilities. They accept two different types of modifiers: modules and tracks. Modules are for active abilities such as putting items into inventories below, causing damage to mobs, and more. Tracks, however, are for more passive abilities such as slowing mobs down and blocking fall damage. These also come in upside-down form.
+
+To get certain versions of the conveyors you must shift right-click with a wrench.
